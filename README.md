@@ -7,6 +7,7 @@ Hi there! 👋 I'm Srimathi
 🧠 Interested in Data Structures, Problem Solving and Artificial Intelligence.
 
 🚀 Aspiring AI Engineer, working towards building practical and meaningful technology projects.
+
 🛠️ Currently Learning
 
 - Python
