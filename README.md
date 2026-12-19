@@ -1,16 +1,29 @@
-## Hi there 👋
+Hi there! 👋 I'm Srimathi
 
-<!--
-**srimathi-1610/srimathi-1610** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 First-year B.Tech Information Technology student.
 
-Here are some ideas to get you started:
+💻 Currently learning Python and strengthening my programming fundamentals.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🧠 Interested in Data Structures, Problem Solving and Artificial Intelligence.
+
+🚀 Aspiring AI Engineer, working towards building practical and meaningful technology projects.
+🛠️ Currently Learning
+
+- Python
+- Data Structures and Algorithms
+- Git and GitHub
+- Problem Solving
+  
+🎯 My Goals
+
+- Strengthen my programming fundamentals.
+- Build practical software projects.
+- Contribute to GitHub.
+- Explore Artificial Intelligence and AI Engineering
+- 
+🔗 Connect With Me
+
+- "LinkedIn" (https://www.linkedin.com/in/sri-mathi-812061457/)
+- "LeetCode" (https://leetcode.com/u/srimathi_kuppusamy/)
+
+Learning,building and improving every day.
